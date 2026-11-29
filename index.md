@@ -2,6 +2,16 @@
 layout: home
 ---
 
+<div class="intro-atelier">
+  <p>Bienvenue dans cet atelier où se construit une réflexion sur les outils d'intelligence artificielle&nbsp;: des observations, des lectures, des rencontres, des discussions… et surtout une pensée en train de se faire. Cet espace, c'est aussi le vôtre. Appropriez-le vous. À nous tous de façonner ensemble la trajectoire IA que nous souhaitons.</p>
+
+  <div class="atelier-image" style="text-align: center;">
+    <img src="{{ '/assets/atelier.png' | relative_url }}"
+         alt="Atelier"
+         style="max-width: 100%; height: auto;">
+  </div>
+</div>
+
 <h2 class="section-title">chroniques</h2>
 
 <div class="chroniques-logo" style="display: flex; justify-content: center;">
