@@ -3,12 +3,12 @@ layout: home
 ---
 
 <div class="intro-atelier">
-  <p><em>Bienvenue dans cet atelier où se construit une réflexion sur les outils d'intelligence artificielle&nbsp;: des observations, des comptes rendus, des rencontres, des discussions… et surtout une pensée en train de se faire. Cet espace, c'est aussi le vôtre. Appropriez-le vous. À nous tous de façonner la trajectoire IA que nous souhaitons.</em></p>
+  <p style="text-align: justify;">Bienvenue dans cet atelier où se construit une réflexion sur les outils d'intelligence artificielle&nbsp;: des observations, des comptes rendus, des rencontres, des discussions… et surtout une pensée en train de se faire. Cet espace, c'est aussi le vôtre. Appropriez-le vous. À nous tous de façonner la trajectoire IA que nous souhaitons.</p>
 
   <div class="atelier-image" style="text-align: center;">
     <img src="{{ '/assets/atelier.png' | relative_url }}"
          alt="Atelier"
-         style="width: 70%; height: auto;">
+         style="width: 85%; height: auto;">
   </div>
 </div>
 
